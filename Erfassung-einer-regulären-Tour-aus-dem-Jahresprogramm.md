@@ -4,7 +4,7 @@ Erfassung einer regulären Tour aus dem Jahresprogramm (Bei Fragen oder Probleme
 
 * Im Menu oben rechts auf #Anmelden# klicken
 
-* Klick auf den Knopf #Login Backend# oder heir(www.jugend-pilatus.ch/contao)
+* Klick auf den Knopf #Login Backend# oder [heir](www.jugend-pilatus.ch/contao)
 
 * Anmelden: Zugangsdanedn werden auf Anfrage abgegeben
 
