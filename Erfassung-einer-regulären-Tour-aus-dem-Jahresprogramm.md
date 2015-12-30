@@ -2,9 +2,11 @@ Erfassung einer regulären Tour aus dem Jahresprogramm (Bei Fragen oder Probleme
 
 * Die Website: www.jugend-pilatus.ch anwählen
 
-* Touren erfassen und bearbeiten anwählen (roter Knopf)
+* Im Menu oben rechts auf #Anmelden# klicken
 
-* Anmelden: Wird auf Anfrage abgegeben
+* Klick auf den Knopf #Login Backend# oder heir(www.jugend-pilatus.ch/contao)
+
+* Anmelden: Zugangsdanedn werden auf Anfrage abgegeben
 
 * Klick auf „Ausschreibung“  (im Menu am linken Bildrand)
 
