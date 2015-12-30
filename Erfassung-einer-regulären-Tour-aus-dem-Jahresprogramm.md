@@ -30,4 +30,4 @@ Erfassung einer regulären Tour aus dem Jahresprogramm (Bei Fragen oder Probleme
 
 * Indem man hinter seiner Tour auf das blaue Pluszeichen klickt, kann man die soeben eingegebenen informationen überprüfen, ob alles richtig übernommen wurde.
 
-* Die Ausschreibung wird unter http://jugend-pilatus-test.ch/contao/index.php/ausschreibungen.html angezeigt wie sie auf der Webseiter veröffentlichet wird.
+* Die Ausschreibung wird unter http://jugend-pilatus.ch/index.php/ausschreibungen.html angezeigt wie sie auf der Webseiter veröffentlichet wird.
