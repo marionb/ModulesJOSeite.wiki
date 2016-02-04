@@ -23,3 +23,11 @@ Das Hochladen und veröffentlichen von Downloads erfolgt wie folgend:
 - Es wird jeweils der zuletzt geänderte Föhn auf der Frontseite automatisch angezeigt.
 - Das Feld "*Reihenfolge (Zahl)*" hat momentan keinen Einfluss und kann ignoriert werden.
 - Beachte dass es für Dateien welche auf der Seite hoch geladen werden eine Grössenbeschränkung von Maximal 2MB (= 2048000 Bytes) gibt! Dateien welche grösser sind als 2MB können nicht hoch geladen werden.
+- Folgende Dateitypen sind im upload erlabt:
+     - jpg
+     - jpeg
+     - gif
+     - png
+     - ico
+     - svg
+     - pdf
